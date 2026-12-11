@@ -13,4 +13,5 @@ Er is gekozen voor geen desktop environment te nemen, en dus enkel met de CLI te
 De user `simon` is toegevoegd tot de sudo-groep en de volgende zaken zijn geinstalleerd geweest:
 - sudo
 - build-essential
+- network-manager
 
