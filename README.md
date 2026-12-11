@@ -15,3 +15,10 @@ De user `simon` is toegevoegd tot de sudo-groep en de volgende zaken zijn geinst
 - build-essential
 - network-manager
 
+De toegekende IP's van de VM's `edge01`, `media01` en `game01` zijn respectievelijk `10.20.27.110/16`, `10.20.27.112` en `10.20.27.112` door gebruik van `nmcli`.
+
+### Login gegevens
+
+De gegevens zijn voor alle aangemaakte VM's hetzelfde:
+- username: simon
+- password: root
